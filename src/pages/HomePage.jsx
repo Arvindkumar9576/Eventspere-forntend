@@ -104,8 +104,7 @@ function Home() {
     async function loadHomePage() {
       setIsLoading(true)
       try {
-        let {data} = await apiclear
-          .get("/api/events/featured",);
+        let {data} = await api.get("/api/events/featured",);
         setFeaturedEvents(data);
       } catch (error) { }
 
